@@ -6,7 +6,6 @@ Proiect de proiectare a unei aplicații desktop de bibliotecă: designul interfe
 
 ## Design în Figma
 
-[Deschide designul în Figma](https://www.figma.com/design/xljGab7c0AJYSrb6ke4Iyt/Untitled?node-id=2-17)
 
 | Ecran | Conținut |
 |---|---|
@@ -17,7 +16,6 @@ Proiect de proiectare a unei aplicații desktop de bibliotecă: designul interfe
 
 ## Diagrama UML Use Case
 
-![Diagrama Use Case](images/diagrama-use-case.png)
 
 - **Utilizator:** își creează cont, se autentifică, caută cărți, deschide setările și se deconectează.
 - **Bibliotecar:** moștenește acțiunile utilizatorului; înregistrează cărți noi, le eliberează și le primește înapoi.
@@ -27,7 +25,7 @@ Autentificarea include validarea datelor, iar eliberarea unei cărți include ve
 
 ## Arhitectura propusă
 
-![Arhitectura aplicației](images/arhitectura.png)
+
 
 | Nivel | Rol |
 |---|---|
