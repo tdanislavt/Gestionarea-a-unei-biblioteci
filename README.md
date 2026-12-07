@@ -60,6 +60,3 @@ GitHub este folosit pentru păstrarea și prezentarea documentației proiectului
     ├── diagrama-use-case.png
     └── arhitectura.png
 ```
-
-- [Document 1: diagrama Use Case](docs/1_Biblioteca_Diagrama_UseCase.docx)
-- [Document 2: arhitectura](docs/2_Biblioteca_Arhitectura.docx)
